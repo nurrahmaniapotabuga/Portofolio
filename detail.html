@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>About Me</title>
+	<link rel="stylesheet" href="bootstrap.css" type="text/css">
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: rgb(46, 5, 5);
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 50pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(60, 2, 2, 0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li>behance</li>
+			<li><a href="https://www.instagram.com/nurrahmania.a?igsh=ODFqbTdyMW5pYnB3" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="about me.png" class="full-width-image">
+			<h1 class="project-title">About Me</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="index.html">Home</a> / About Me
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Introduction</h2>
+						<p>Halo! Perkenalkan, nama saya Nur Rahmania Potabuga. Saya seorang mahasiswa Sistem Informasi yang saat ini menempuh pendidikan di Universitas Islam Negeri Datokarama Palu. Saya berasal dari Kota Palu, Sulawesi Tengah, sebuah kota yang penuh cerita dan menjadi bagian penting dari perjalanan hidup saya.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>My Hometown</h2>
+						<h3>Kota Palu, Sulawesi Tengah</h3>
+						<p>Kota Palu adalah sebuah kota yang terletak di tepi laut dan sekaligus Ibukota dari provinsi Sulawesi Tengah, Indonesia. Palu merupakan kota yang terletak di Sulawesi Tengah, berbatasan dengan Kabupaten Donggala di sebelah barat dan utara, Kabupaten Sigi di sebelah selatan, dan Kabupaten Parigi Moutong di sebelah timur. Kota Palu dijuluki sebagai kota lima dimensi yang terdiri atas lembah, lautan, sungai, pegunungan, dan teluk. Letak Kota Palu dekat dengan garis khatulistiwa, dengan koordinatnya 0,35 – 1,20 LU dan 120 – 122,90 BT. Pada tahun 2021, penduduk Kota Palu berjumlah 372.113 jiwa, dengan kepadatan 942 jiwa/km2.</p>
+						
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>My Personality</h2>
+						<p>Saya adalah pribadi yang suka mencoba hal baru dan tidak takut keluar dari zona nyaman. Saya senang berinteraksi dengan orang lain karena dari setiap pertemuan, saya bisa mendapatkan sudut pandang dan pengalaman baru. Meskipun saya orang yang sabar, terkadang saya mudah panik ketika menghadapi sesuatu yang mendadak, tetapi dari situ saya belajar untuk lebih tenang dan berpikir terlebih dahulu sebelum bertindak. Saya juga memiliki rasa ingin tahu yang tinggi terhadap hal-hal baru di sekitar saya, dan selalu berusaha berkembang serta memperbaiki diri sedikit demi sedikit setiap hari.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Fun Fact</h2>
+						<p>saya senang mencoba berbagai jenis makanan baru, menikmati kopi, dan menyukai makanan pedas -walaupun ironisnya saya punya penyakit lambung, jadi kadang harus pintar-pintar mengatur diri. Saya juga suka mengoleksi foto pemandangan seperti sunset, langit dan monumen. Di waktu luang, saya biasanya menonton film, dan sebelum mulai mengerjakan tugas apa pun, saya hampir selalu memutar lagu terlebih dahulu karena itu bisa meningkatkan fokus dan mood.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Archive</h2>
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							<input type="radio" name="slider" id="slide2" class="slider-toggle">
+							<input type="radio" name="slider" id="slide3" class="slider-toggle">
+							
+							<div class="slider-container">
+								<div class="slider-slide">
+									<figure>
+									<img src="kota palu.jpg" class="intro-img" alt="Jone Doe">
+									<figcaption>
+										View Kota Palu, Sulawesi Tengah
+									</figcaption>
+									</figure>
+								</div>
+								<div class="slider-slide">
+									<img src="./img/cosmetics2.jpg" alt="Cosmetics Project">
+								</div>
+								<div class="slider-slide">
+									<img src="./img/cosmetics3.jpg" alt="iPad App">
+								</div>
+							</div>
+							
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+								<label for="slide2" class="slider-dot"></label>
+								<label for="slide3" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+	<footer id="contact">
+		<h2>Interested in<br>
+			learning more?<br>nrahmania028@gmail.com</h2>
+			<p>designed & developed by Nur Rahmania Potabuga</p>
+		</footer>
+	</body>
+	</html>

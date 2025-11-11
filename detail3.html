@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>User Experience Design for Dashboard App</title>
+	<link rel="stylesheet" href="bootstrap.css" type="text/css">
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 40pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(86, 7, 7, 0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li>behance</li>
+			<li><a href="https://www.instagram.com/nurrahmania.a?igsh=ODFqbTdyMW5pYnB3" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="travel.png" class="full-width-image" alt="Dashboard App UX Design Project">
+			<h1 class="project-title">My Hobby</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="index.html">Home</a> / My Hobby
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Traveling</h2>
+						<p>Setiap perjalanan selalu punya cerita. Saya suka melihat pemandangan, memotret tempat yang saya kunjungi, mencoba makanan khas daerah, dan bertemu orang baru.</p>
+                        <h3>Beberapa tempat yang pernah saya kunjungi :</h3>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Manado, Sulawesi Utara</h2>
+						<p>Saya pernah berkunjung ke Manado, Sulawesi Utara, yang merupakan kampung halaman papa saya. Selain menjadi perjalanan keluarga, pengalaman ini terasa istimewa karena saya bisa mengenal budaya, makanan, dan suasana kota yang berbeda dari tempat tinggal saya. Manado terkenal dengan keindahan lautnya, keramahan warganya, dan kuliner pedasnya—sesuai dengan selera saya. Perjalanan ini membuat saya semakin menyukai traveling, karena setiap kota punya cerita dan keunikannya sendiri.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Balikpapan, Kalimantan Timur</h2>
+						<p>Saya juga pernah berkunjung ke Balikpapan, Kalimantan Timur. Kota ini terkenal sebagai pusat industri minyak dan gas, sampai mendapat julukan “Kota Minyak” karena sejarah panjangnya dalam dunia perminyakan. Meskipun dikenal sebagai kota industri, Balikpapan punya suasana yang bersih, rapi, dan modern. Salah satu tempat yang berkesan bagi saya adalah Pantai Melawai, yang terkenal sebagai titik favorit untuk melihat sunset. Pemandangan laut dan perahu yang berlalu-lalang membuat suasana sore di Pantai Melawai terasa tenang dan indah. Selain itu, Balikpapan juga punya banyak kuliner yang lezat. Perjalanan ini memberikan pengalaman baru dan membuat saya menyadari bahwa sebuah kota industri pun bisa tetap memiliki pesona alam yang memikat.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+        <section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Pare, Kediri - Kampung Inggris</h2>
+						<p>Saya juga pernah berkunjung ke Pare, Kediri, atau yang lebih dikenal dengan sebutan Kampung Inggris. Tempat ini terkenal sebagai pusat kursus bahasa Inggris terbesar di Indonesia, dengan suasana belajar yang sangat aktif dan penuh energi. Hampir setiap sudut kampung dipenuhi pelajar dari berbagai daerah, sepeda yang hilir-mudik, serta kelas yang berlangsung dari pagi hingga malam.
+                        Selama berada di Pare, saya tidak hanya belajar bahasa Inggris di Brilliant English Course, tetapi juga merasakan bagaimana rasanya tinggal di lingkungan yang mendorong semua orang untuk berani berbicara, berlatih, dan berkembang setiap hari. Atmosfernya sederhana namun sangat menyenangkan—mulai dari asrama yang ramai, warung kopi tempat latihan speaking, sampai perasaan bangga ketika mampu berbicara lebih percaya diri. Pare memberikan banyak pengalaman baru, mulai dari belajar mandiri, bertemu teman dari berbagai kota, hingga merasakan kehidupan pelajar yang jauh dari rumah.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+        <section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Gunung Bromo & Kota Batu, Malang</h2>
+						<p>Saya juga pernah berkunjung ke Gunung Bromo, salah satu destinasi wisata terkenal di Jawa Timur. Perjalanan ke sana menjadi pengalaman yang sangat berkesan, terutama karena saya pergi bersama kelas DRONA, sehingga suasananya lebih seru dan menyenangkan. Kami menikmati perjalanan dengan jeep, merasakan udara dingin pegunungan, dan pemandangan lautan pasir yang luas.
+                        Momen paling indah adalah saat menyaksikan sunrise dari Bukit Penanjakan. Langit perlahan berubah warna, matahari terbit di balik gunung, dan semua orang terdiam menikmati keindahan tersebut. Perjalanan ini bukan hanya tentang melihat pemandangan, tetapi juga tentang kebersamaan, tawa, dan pengalaman baru bersama teman-teman. Bromo membuat saya semakin mencintai traveling, terutama ke tempat-tempat alam yang menenangkan dan memanjakan mata.</p>
+                        <p>Tidak hanya itu, saya juga pernah berkunjung ke Kota Batu, Malang. Di sana saya menghabiskan waktu di Jatim Park 2, sebuah tempat wisata edukasi yang menampilkan berbagai hewan dari berbagai belahan dunia. Banyak replika hewan purba hingga satwa modern yang dipamerkan dengan konsep yang menarik dan interaktif. Tempatnya sangat menyenangkan, cocok untuk belajar sekaligus menikmati wisata.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Archive</h2>
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							<input type="radio" name="slider" id="slide2" class="slider-toggle">
+							<input type="radio" name="slider" id="slide3" class="slider-toggle">
+							
+							<div class="slider-container">
+								<div class="slider-slide">
+									<img src="jtp.jpg" alt="Dashboard App Main Interface">
+								</div>
+								<div class="slider-slide">
+									<img src="bromo1.jpg" alt="Dashboard App Analytics View">
+								</div>
+								<div class="slider-slide">
+									<img src="melawai1.jpg" alt="Dashboard App Mobile View">
+								</div>
+							</div>
+							
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+								<label for="slide2" class="slider-dot"></label>
+								<label for="slide3" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+	<footer id="contact">
+		<h2>Interested in<br>
+			learning more?<br>nrahmania028@gmail.com</h2>
+			<p>designed & developed by Nur Rahmania Potabuga</p>
+		</footer>
+	</body>
+	</html>
